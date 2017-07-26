@@ -1,1 +1,0 @@
-[![Visit our IRC channel](https://kiwiirc.com/buttons/irc.kiwiirc.com/your_channel.png)](https://kiwiirc.com/client/irc.kiwiirc.com/#your_channel)
