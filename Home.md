@@ -15,3 +15,4 @@ altra wiki:
 https://www.irc.wiki/User_talk:Unwhsc   
 
 
+(guardare sul sito principale per avere informazioni sulla prossima [[sessione]] di chat)
